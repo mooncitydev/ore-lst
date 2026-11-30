@@ -86,7 +86,7 @@ async fn compound(
     rpc: &RpcClient,
     payer: &solana_sdk::signer::keypair::Keypair,
 ) -> Result<(), anyhow::Error> {
-    let ix = ore_lst_api::sdk::compound(payer.pubkey());
+    let ix = ore_lst_api::sdk::compound(payer.pubkey(), payer.pubkey());
     submit_transaction(rpc, payer, &[ix]).await.unwrap();
     rate(rpc).await.unwrap();
     Ok(())

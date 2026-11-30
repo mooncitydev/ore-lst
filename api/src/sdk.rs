@@ -128,7 +128,7 @@ pub fn unwrap(signer: Pubkey, payer: Pubkey, amount: u64) -> Instruction {
 /// Builds an instruction to compound staking rewards.
 ///
 /// Claims pending ORE staking rewards and re-stakes them to increase vault value.
-pub fn compound(signer: Pubkey) -> Instruction {
+pub fn compound(signer: Pubkey, payer: Pubkey) -> Instruction {
     let ore_mint_address = MINT_ADDRESS;
     let treasury_address = treasury_pda().0;
     let treasury_tokens_address = get_associated_token_address(&treasury_address, &MINT_ADDRESS);
@@ -141,6 +141,7 @@ pub fn compound(signer: Pubkey) -> Instruction {
         program_id: crate::ID,
         accounts: vec![
             AccountMeta::new(signer, true),
+            AccountMeta::new(payer, true),
             AccountMeta::new(ore_mint_address, false),
             AccountMeta::new(stake_address, false),
             AccountMeta::new(stake_tokens_address, false),
