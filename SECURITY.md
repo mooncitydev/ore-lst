@@ -1,20 +1,24 @@
-# Security policy
+# Security Policy
 
-## Supported versions
+### Reporting security problems in the ORE LST contract
 
-Security updates apply to the latest commit on the default branch of this repository and to deployed program versions the maintainers currently support. Older revisions may not receive backports.
+**DO NOT CREATE A GITHUB ISSUE** to report a security problem.
 
-## Reporting a vulnerability
+Instead please use this [Report a Vulnerability](https://github.com/regolith-labs/ore-lst/security/advisories/new) link.
+Provide a helpful title, detailed description of the vulnerability and an exploit
+proof-of-concept. Speculative submissions without proof-of-concept will be closed
+with no further consideration.
 
-Please report security issues privately so they can be addressed before public disclosure.
+If you haven't done so already, please **enable two-factor auth** in your GitHub account.
 
-- **Email:** hardhatchad@gmail.com  
-- **Discord:** hardhatchad (as listed in the on-chain security.txt for this program)
+Expect a response as fast as possible in the advisory, typically within 72 hours.
 
-Include a clear description of the issue, affected components (program, API crate, CLI), and steps to reproduce if applicable. We aim to acknowledge reports within a few business days.
+If you do not receive a response in the advisory, send an email to
+hardhatchad@gmail.com with the full URL of the advisory you have created.  DO NOT
+include attachments or provide detail sufficient for exploitation regarding the
+security issue in this email. **Only provide such details in the advisory**.
 
-Please do not open a public GitHub issue for undisclosed vulnerabilities.
-
-## Disclosure
-
-After a fix is available, we may coordinate public disclosure with the reporter. Credit will be offered if desired.
+If you do not receive a response from hardhatchad@gmail.com please followup with
+the team directly. You can do this in the `#general` channel of the
+[ORE discord server](https://discord.com/invite/4TQfshAAsT), by pinging the `Team`
+role in the channel and referencing the fact that you submitted a security problem.
